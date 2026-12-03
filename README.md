@@ -6,8 +6,7 @@ This project demonstrates basic web server administration, Linux commands, SSH c
 
 ## Project URL
 
-http://YOUR_PUBLIC_IP
-
+(https://roadmap.sh/projects/static-site-server)
 ## Features
 
 - Linux server setup on AWS EC2
